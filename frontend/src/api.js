@@ -1,6 +1,6 @@
 import axios from 'axios';
 // const api=axios.create({baseURL:import.meta.env.VITE_API_URL||'http://localhost:5000/api',withCredentials:true});
-const api=axios.create({baseURL:import.meta.env.VITE_API_URL||'https://workforceos-ivory.vercel.app/login/api',withCredentials:true});
+const api=axios.create({baseURL:import.meta.env.VITE_API_URL||'https://attendencechecker.onrender.com/api',withCredentials:true});
 let accessToken=localStorage.getItem('attendance_access');
 export const setToken=t=>{accessToken=t;if(t)localStorage.setItem('attendance_access',t);else localStorage.removeItem('attendance_access');};
 api.interceptors.request.use(c=>{if(accessToken)c.headers.Authorization=`Bearer ${accessToken}`;return c;});
