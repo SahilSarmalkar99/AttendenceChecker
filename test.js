@@ -1,2 +1,2 @@
 console.log("Testing POST DEPLOY FIXER")
-console.log("v5")
+console.log("v6")
